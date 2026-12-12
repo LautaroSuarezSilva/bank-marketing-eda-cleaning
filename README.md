@@ -1,6 +1,3 @@
-# bank-marketing-eda-cleaning
-Data cleaning, exploratory data analysis (EDA), and macroeconomic insights on Portuguese bank term deposit marketing campaigns using Python &amp; Pandas.
-
 # Limpieza de Datos y Análisis Exploratorio: Campañas de Marketing Bancario (Portugal)
 Repositorio correspondiente a la pre-entrega de manipulación y limpieza de datos con **Python** y **Pandas**, utilizando el *Bank Marketing Dataset* (`bank-additional-full.csv`, UCI Machine Learning Repository / Kaggle), que registra 41.188 contactos telefónicos de una institución bancaria portuguesa entre mayo de 2008 y noviembre de 2010 junto con indicadores macroeconómicos de la Eurozona.
 
